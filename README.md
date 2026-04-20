@@ -21,11 +21,13 @@ https://github.com/user-attachments/assets/034eb0c5-e93c-4479-a1f6-8a3bba387d2e
 
 Soloon is a turn-based commit-reveal game where all players pick actions simultaneously, then resolve outcomes on-chain.
 
-This parent repository groups:
-- the **frontend game client** (`soloon-react`)
-- the **on-chain programs** (`soloon-programs-magicblock`)
+This repository is a **demo aggregator** that groups frontend and backend into one place for easier access.
 
-Use this README as the entry point, then jump into each subproject for detailed setup and development instructions.
+The original source repositories are:
+- Frontend: [https://github.com/TNTXdotai/soloon](https://github.com/TNTXdotai/soloon)
+- On-chain programs (backend): [https://github.com/TNTXdotai/soloon-programs-magicblock](https://github.com/TNTXdotai/soloon-programs-magicblock)
+
+Both source repositories contain their full history and commits. This repo exists to bundle both parts into a single workspace and make the demo easier to run and review.
 
 ---
 
