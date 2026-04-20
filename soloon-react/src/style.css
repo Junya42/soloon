@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Bronco";
+  src: url("./fonts/Bronco.ttf");
+  font-display: swap;
+}
+
+.font-bronco {
+  font-family: "Bronco", sans-serif;
+}
